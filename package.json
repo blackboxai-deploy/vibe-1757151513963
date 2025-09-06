@@ -4,9 +4,9 @@
   "private": true,
   "description": "Comprehensive Vehicle Tracking System for IT GIS Solutions",
   "scripts": {
-    "dev": "PORT=3000 next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && PORT=3000 next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
